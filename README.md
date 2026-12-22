@@ -1,17 +1,44 @@
-# Tractor Supply Store Locations
+# tractor-supply
 
-A static dataset of Tractor Supply Co. store locations across the United States. Includes address, city, state, zip, phone, and lat/lng coordinates for ~2,494 stores.
+Standalone data repo for [Mission Mischief](https://missionmischief.online) — a community discovery game that sends players on real-world missions at real nearby locations.
 
-Coordinates sourced via the [U.S. Census Bureau Geocoder](https://geocoding.geo.census.gov/).
+**Live data:** https://mission-mischief.github.io/tractor-supply/data/tractor-supply.json
 
-## Data
+**Records:** 2,494 — static dataset, no auto-refresh
 
-`data/tractor-supply.json` — store records with name, address, city, state, zip, lat/lng, and phone.
+---
 
-## Data Source
+## Schema
 
-Store location data sourced from [storelocators.com](https://www.storelocators.com/store-lists/tractor_supply_co) — © Tractor Supply Co. All rights reserved.
+```json
+{
+  "id": "tractor_supply_1",
+  "name": "Tractor Supply",
+  "brand": "Tractor Supply",
+  "type": "tractor_supply",
+  "subtype": "farm_supply",
+  "address": "1320 West Interstate 20",
+  "city": "Monahans",
+  "state": "TX",
+  "zip": "79756",
+  "lat": 31.5755564,
+  "lng": -102.892465,
+  "phone": "+14329432466",
+  "website": null,
+  "hasEvents": false,
+  "overtureId": null,
+  "lastUpdated": "2026-12-20"
+}
+```
+
+---
+
+## Data source
+
+Scraped from Tractor Supply Co store locator. Static dataset — no scheduled refresh.
+
+---
 
 ## License
 
-MIT © 2026 [Loyal9 LLC](https://loyal9.com)
+MIT © 2026 Loyal9 LLC
